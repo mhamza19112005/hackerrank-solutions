@@ -1,0 +1,7 @@
+# Question: Loops
+# link : https://www.hackerrank.com/domains/python?filters%5Bstatus%5D%5B%5D=solved
+#Answer:
+n = int(input())
+
+for i in range(n):
+    print(i ** 2)
